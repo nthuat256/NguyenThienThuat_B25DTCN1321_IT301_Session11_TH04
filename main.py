@@ -16,24 +16,20 @@ def show_menu():
 
 def show_history(reader):
     """Menu phu xem danh sach bai co the quay lai hoac tien toi."""
-    while True:
-        print()
-        print("----- XEM LỊCH SỬ -----")
-        print("1. Danh sách quay lại được")
-        print("2. Danh sách tiến tới được")
-        print("3. Quay lại menu chính")
-        choice = input("Chọn chức năng (1-3): ").strip()
+    print()
+    print("----- XEM LỊCH SỬ -----")
+    print("1. Danh sách quay lại được")
+    print("2. Danh sách tiến tới được")
+    choice = input("Chọn chức năng (1-2): ").strip()
 
-        if choice == "1":
-            items = history(reader, "back")
-            print(", ".join(items) if items else "(trống)")
-        elif choice == "2":
-            items = history(reader, "forward")
-            print(", ".join(items) if items else "(trống)")
-        elif choice == "3":
-            return
-        else:
-            print("Lựa chọn không hợp lệ.")
+    if choice == "1":
+        items = history(reader, "back")
+        print(", ".join(items) if items else "(trống)")
+    elif choice == "2":
+        items = history(reader, "forward")
+        print(", ".join(items) if items else "(trống)")
+    else:
+        print("Lựa chọn không hợp lệ.")
             print("Lựa chọn không hợp lệ, vui lòng nhập số từ 1 đến 6.")
 
 
