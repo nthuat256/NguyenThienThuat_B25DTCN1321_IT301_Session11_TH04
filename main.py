@@ -34,6 +34,7 @@ def show_history(reader):
             return
         else:
             print("Lựa chọn không hợp lệ.")
+            print("Lựa chọn không hợp lệ, vui lòng nhập số từ 1 đến 6.")
 
 
 def main():
